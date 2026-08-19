@@ -1,4 +1,4 @@
-const BASE_URL = 'http://localhost:5000/api/employees';
+const BASE_URL = 'https://deploy-learning-backend.onrender.com/api/employees';
 
 export const getEmployees = async () => {
   const res = await fetch(BASE_URL);
